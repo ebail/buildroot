@@ -24,6 +24,12 @@
 	chosen {
 		stdout-path = "serial0:115200n8";
 	};
+	hcsr04: hcsr04@0 {
+		compatible = "st,hcsr04";
+		status = "okay";
+		echo-gpio = <&gpioa 11 GPIO_ACTIVE_HIGH>;
+		trig-gpio = <&gpioa 12 GPIO_ACTIVE_HIGH>;
+	};
 };
 
 &cryp1 {
